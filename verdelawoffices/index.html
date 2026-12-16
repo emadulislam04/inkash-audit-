@@ -317,111 +317,150 @@
       background: var(--emerald);
     }
 
-    /* Clean Bullet Grid (Issues & Fixes) */
-    .clean-bullet-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: clamp(10px, 1.8vw, 14px) clamp(14px, 2vw, 20px);
+    /* Clean Boxless Accordion System (Issues, Questions & Fixes) */
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
       width: 100%;
-      margin-top: 16px;
+      margin-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
       box-sizing: border-box;
     }
 
-    @media (max-width: 768px) {
-      .clean-bullet-grid {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
+    .audit-accordion {
+      width: 100%;
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 0;
+      box-sizing: border-box;
     }
 
-    .clean-bullet-item {
+    .accordion-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: clamp(14px, 2.2vw, 18px) 4px;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+      transition: color 0.18s ease;
+    }
+
+    .accordion-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion-summary::marker {
+      content: "";
+    }
+
+    .accordion-summary:focus-visible {
+      outline: 2px solid var(--blue-accent);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    .accordion-summary-left {
       display: flex;
       align-items: flex-start;
       gap: 14px;
-      background: none;
-      border: none;
-      border-radius: 0;
-      padding: 6px 0;
       min-width: 0;
-      width: 100%;
-      box-sizing: border-box;
+      flex: 1 1 auto;
+    }
+
+    .accordion-title {
+      font-size: clamp(1rem, 2.2vw, 1.12rem);
+      font-weight: 600;
+      color: #F8FAFC;
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+      word-break: break-word;
+      min-width: 0;
+      margin: 0;
+      transition: color 0.18s ease;
+    }
+
+    .accordion-summary:hover .accordion-title {
+      color: #FFFFFF;
+    }
+
+    .accordion-chevron {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: #94A3B8;
+      transition: transform 0.22s ease, color 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .accordion-summary:hover .accordion-chevron,
+    .audit-accordion[open] .accordion-chevron {
+      color: var(--blue-accent);
+    }
+
+    .audit-accordion[open] .accordion-chevron {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      padding: 0 28px clamp(16px, 2.4vw, 20px) 42px;
+      font-size: clamp(0.92rem, 1.9vw, 1rem);
+      font-weight: 400;
+      line-height: 1.72;
+      color: #CBD5E1;
+      max-width: 78ch;
       word-break: break-word;
     }
 
-    .circle-icon-red, .circle-icon-green {
+    @media (max-width: 640px) {
+      .accordion-summary {
+        gap: 12px;
+        padding: 15px 2px;
+      }
+      .accordion-summary-left {
+        gap: 12px;
+      }
+      .accordion-body {
+        padding: 0 6px 16px 38px;
+        font-size: 0.94rem;
+        line-height: 1.68;
+      }
+    }
+
+    .circle-icon-red, .circle-icon-green, .question-num {
       flex-shrink: 0;
-      width: 24px;
-      height: 24px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       font-weight: 800;
       margin-top: 2px;
     }
 
     .circle-icon-red {
       background: rgba(239, 68, 68, 0.18);
-      color: var(--crimson);
-      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #F87171;
+      border: 1px solid rgba(239, 68, 68, 0.4);
     }
 
     .circle-icon-green {
       background: rgba(16, 185, 129, 0.18);
-      color: var(--emerald);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-    }
-
-    .clean-bullet-item h4 {
-      font-size: clamp(0.86rem, 1.8vw, 0.96rem);
-      font-weight: 600;
-      color: #FFFFFF;
-      margin: 0;
-      line-height: 1.45;
-      word-break: break-word;
-      min-width: 0;
-    }
-
-    /* Questions Wrap */
-    .questions-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      width: 100%;
-      margin-top: 16px;
-      box-sizing: border-box;
-    }
-
-    .question-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      background: none;
-      border: none;
-      border-radius: 0;
-      padding: 6px 0;
-      font-size: clamp(0.86rem, 1.8vw, 0.96rem);
-      line-height: 1.5;
-      color: #E2E8F0;
-      word-break: break-word;
-      box-sizing: border-box;
-      width: 100%;
+      color: #34D399;
+      border: 1px solid rgba(16, 185, 129, 0.4);
     }
 
     .question-num {
-      flex-shrink: 0;
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
       background: rgba(59, 130, 246, 0.2);
-      color: var(--blue-accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      color: #93C5FD;
+      border: 1px solid rgba(59, 130, 246, 0.4);
       font-weight: 700;
-      font-size: 0.82rem;
-      margin-top: 2px;
     }
 
     /* Mockup Frame */
@@ -921,31 +960,67 @@
     <!-- Section 1: Problems / Leaks -->
     <section class="audit-section" id="issues">
       <h2 class="section-heading"><span class="heading-pill"></span> Also, we found these critical leaks</h2>
-      <div class="clean-bullet-grid">
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>No discreet confidential consultation funnel</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>Slow 6.4s mobile load on phones</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>Missing child custody & asset division triage</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>Uncompressed multi-megabyte hero portraits</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>Lack of clear step-by-step divorce process roadmap</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-red">&#10005;</div>
-          <h4>No sticky tap-to-call for urgent domestic motions</h4>
-        </div>
+      <div class="accordion-list">
+        <details class="audit-accordion" name="issues-accordion" open>
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">No discreet confidential consultation funnel</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Spouses researching divorce or custody options often browse privately on their phones and need a calm, confidential way to request a consult without feeling exposed.</div>
+        </details>
+        <details class="audit-accordion" name="issues-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">Slow 6.4s mobile load on phones</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Private mobile searchers expect a smooth, modern experience. A 6+ second load time creates immediate frustration and drives prospects to more responsive local firms.</div>
+        </details>
+        <details class="audit-accordion" name="issues-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">Missing child custody & asset division triage</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Parents and high-asset spouses want to know right away that you handle their specific situation. Generic practice text leaves their core questions unanswered.</div>
+        </details>
+        <details class="audit-accordion" name="issues-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">Uncompressed multi-megabyte hero portraits</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Oversized image files bog down mobile browsers and push your primary consultation call-to-action below the visible screen.</div>
+        </details>
+        <details class="audit-accordion" name="issues-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">Lack of clear step-by-step divorce process roadmap</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Divorce feels overwhelming. Without a clear, empathetic 3-step overview of what happens next, anxious visitors hesitate to take the first step.</div>
+        </details>
+        <details class="audit-accordion" name="issues-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+              <span class="accordion-title">No sticky tap-to-call for urgent domestic motions</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Clients dealing with urgent parenting time or protective order issues need immediate, frictionless phone access from any page on your site.</div>
+        </details>
       </div>
     </section>
 
@@ -954,50 +1029,104 @@
       <h2 class="section-heading">
         <span class="heading-pill"></span> The audit has raised these questions
       </h2>
-      <div class="questions-wrap">
-        <div class="question-row">
-          <span class="question-num">1</span>
-          <span>Can a parent facing child custody disputes book a discreet consultation in under 15 seconds?</span>
-        </div>
-        <div class="question-row">
-          <span class="question-num">2</span>
-          <span>Are clients dropping off before reading your compassionate family law experience?</span>
-        </div>
-        <div class="question-row">
-          <span class="question-num">3</span>
-          <span>Is an outdated, slow mobile page costing your practice 5 to 10 high-value family retainers?</span>
-        </div>
+      <div class="accordion-list">
+        <details class="audit-accordion" name="questions-accordion" open>
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="question-num" aria-hidden="true">1</span>
+              <span class="accordion-title">Can a parent facing child custody disputes book a discreet consultation in under 15 seconds?</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">When consultation booking requires hunting for a phone number or filling out a clunky desktop form, stressed parents often give up and call another attorney.</div>
+        </details>
+        <details class="audit-accordion" name="questions-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="question-num" aria-hidden="true">2</span>
+              <span class="accordion-title">Are clients dropping off before reading your compassionate family law experience?</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Slow load speeds and cluttered mobile layouts prevent prospective clients from ever seeing the credentials and empathy that set your practice apart.</div>
+        </details>
+        <details class="audit-accordion" name="questions-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="question-num" aria-hidden="true">3</span>
+              <span class="accordion-title">Is an outdated, slow mobile page costing your practice 5 to 10 high-value family retainers?</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Modernizing your mobile flow and simplifying intake turns existing search traffic into significantly more booked family law consultations.</div>
+        </details>
       </div>
     </section>
 
     <!-- Section 3: Fixes -->
     <section class="audit-section" id="fixes">
       <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> This is how we fixed them</h2>
-      <div class="clean-bullet-grid">
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Pre-rendered <span class="text-highlight">ultra-fast edge</span> architecture</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Sub-second <span class="text-highlight">0.8s mobile load</span> speed</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Discreet 1-tap confidential consultation intake</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Clear divorce & custody roadmap breakdown</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Prominent mediation & litigation credentials</h4>
-        </div>
-        <div class="clean-bullet-item">
-          <div class="circle-icon-green">&#10003;</div>
-          <h4>Sticky mobile call and consult scheduler</h4>
-        </div>
+      <div class="accordion-list">
+        <details class="audit-accordion" name="fixes-accordion" open>
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Pre-rendered <span class="text-highlight">ultra-fast edge</span> architecture</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Clean, modern architecture delivers near-instant page loads on every smartphone, giving your firm a polished, trustworthy first impression.</div>
+        </details>
+        <details class="audit-accordion" name="fixes-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Sub-second <span class="text-highlight">0.8s mobile load</span> speed</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Fully optimized imagery and lightweight styling cut load times from over 6 seconds down to under 1 second.</div>
+        </details>
+        <details class="audit-accordion" name="fixes-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Discreet 1-tap confidential consultation intake</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">A private, low-friction intake flow lets cautious spouses share their situation and request a safe callback time in seconds.</div>
+        </details>
+        <details class="audit-accordion" name="fixes-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Clear divorce & custody roadmap breakdown</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">A calm, scannable step-by-step guide walks prospective clients through what to expect from the first consultation onward.</div>
+        </details>
+        <details class="audit-accordion" name="fixes-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Prominent mediation & litigation credentials</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Your Michigan family law experience, client testimonials, and bar distinctions are positioned cleanly above the fold.</div>
+        </details>
+        <details class="audit-accordion" name="fixes-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Sticky mobile call and consult scheduler</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">High-intent visitors can tap to call or reserve a private consultation slot directly from their phone without scrolling back up.</div>
+        </details>
       </div>
     </section>
 
