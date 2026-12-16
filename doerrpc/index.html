@@ -238,15 +238,22 @@
       word-break: break-word;
     }
 
-    .hero-check-icon {
-      color: #34D399;
-      font-size: 0.88rem;
+    .hero-check-icon, .hero-issue-icon {
+      font-size: 0.84rem;
       font-weight: 700;
       line-height: 1;
       flex-shrink: 0;
       background: none;
       border: none;
       padding: 0;
+    }
+
+    .hero-check-icon {
+      color: #34D399;
+    }
+
+    .hero-issue-icon {
+      color: #F87171;
     }
 
     @media (max-width: 640px) {
@@ -383,9 +390,9 @@
     .clean-point-list {
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 9px;
       width: 100%;
-      margin-top: 14px;
+      margin-top: 12px;
       background: none;
       border: none;
       padding: 0;
@@ -394,8 +401,8 @@
 
     .clean-point-item {
       display: flex;
-      align-items: flex-start;
-      gap: 12px;
+      align-items: center;
+      gap: 10px;
       width: 100%;
       background: none;
       border: none;
@@ -406,11 +413,11 @@
     }
 
     .clean-point-text {
-      font-size: clamp(0.86rem, 1.55vw, 0.94rem);
+      font-size: clamp(0.82rem, 1.45vw, 0.9rem);
       font-weight: 400;
       color: rgba(241, 245, 249, 0.9);
       opacity: 0.9;
-      line-height: 1.5;
+      line-height: 1.45;
       letter-spacing: -0.005em;
       word-break: break-word;
       min-width: 0;
@@ -419,28 +426,27 @@
 
     @media (max-width: 640px) {
       .clean-point-list {
-        gap: 10px;
+        gap: 8px;
       }
       .clean-point-item {
-        gap: 10px;
+        gap: 9px;
       }
       .clean-point-text {
-        font-size: 0.86rem;
-        line-height: 1.48;
+        font-size: 0.82rem;
+        line-height: 1.44;
       }
     }
 
     .circle-icon-red, .circle-icon-green, .question-num {
       flex-shrink: 0;
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 800;
-      margin-top: 1px;
     }
 
     .circle-icon-red {
@@ -932,16 +938,16 @@
       </h1>
       <div class="hero-bullets">
         <div class="hero-bullet-item">
-          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
-          <span>Clients check your site before calling</span>
+          <span class="hero-issue-icon" aria-hidden="true">&#10005;</span>
+          <span>6.3s slow mobile load</span>
         </div>
         <div class="hero-bullet-item">
-          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
-          <span>Big room to improve speed &amp; trust</span>
+          <span class="hero-issue-icon" aria-hidden="true">&#10005;</span>
+          <span>Weak local Google SEO</span>
         </div>
         <div class="hero-bullet-item">
-          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
-          <span>Capture Google Search clients directly</span>
+          <span class="hero-issue-icon" aria-hidden="true">&#10005;</span>
+          <span>No discreet mobile booking</span>
         </div>
       </div>
     </section>
@@ -978,15 +984,15 @@
       <div class="clean-point-list">
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">50%+ of private mobile searchers bounce from 6s+ page load times</p>
+          <p class="clean-point-text">50%+ mobile visitors bounce from 6s+ load</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">60%+ of local family law Google & Maps clicks lost to weak SEO</p>
+          <p class="clean-point-text">60%+ local Google clicks lost to weak SEO</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">35% of warm referrals & parents drop off on an outdated mobile layout</p>
+          <p class="clean-point-text">35% of referrals drop off on outdated mobile</p>
         </div>
       </div>
     </section>
@@ -999,15 +1005,15 @@
       <div class="clean-point-list">
         <div class="clean-point-item">
           <span class="question-num" aria-hidden="true">1</span>
-          <p class="clean-point-text">Sub-0.8s mobile-first edge rebuild with clean, calm typography</p>
+          <p class="clean-point-text">Sub-0.8s mobile-first edge rebuild</p>
         </div>
         <div class="clean-point-item">
           <span class="question-num" aria-hidden="true">2</span>
-          <p class="clean-point-text">Michigan family law local SEO & structured Attorney schema setup</p>
+          <p class="clean-point-text">Local family law SEO & Attorney schema</p>
         </div>
         <div class="clean-point-item">
           <span class="question-num" aria-hidden="true">3</span>
-          <p class="clean-point-text">Discreet 1-tap consult scheduler & 3-step roadmap above the fold</p>
+          <p class="clean-point-text">1-tap discreet consult booking above fold</p>
         </div>
       </div>
     </section>
@@ -1018,15 +1024,15 @@
       <div class="clean-point-list">
         <div class="clean-point-item">
           <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">2x more lead capture & booked divorce or custody consultations</p>
+          <p class="clean-point-text">2x more lead capture & booked consults</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">+30–40% more local families coming to your website from Google Search</p>
+          <p class="clean-point-text">+30–40% more clients from Google Search</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">3x faster mobile experience that converts referrals with zero phone tag</p>
+          <p class="clean-point-text">3x faster mobile trust, zero phone tag</p>
         </div>
       </div>
     </section>
