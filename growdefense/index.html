@@ -449,6 +449,177 @@
       font-weight: 800;
     }
 
+    .loss-metric-val {
+      font-family: 'JetBrains Mono', monospace;
+      color: #FCA5A5;
+      font-weight: 600;
+    }
+
+    .losses-note {
+      margin-top: 12px;
+      font-size: clamp(0.8rem, 1.4vw, 0.88rem);
+      color: var(--text-dim);
+      line-height: 1.55;
+      max-width: 72ch;
+    }
+
+    /* Priority Fixes Table (3 Actionable Improvements with Targets) */
+    .fixes-table {
+      width: 100%;
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-sizing: border-box;
+    }
+
+    .fix-target-header {
+      display: grid;
+      grid-template-columns: 72px 1fr 1fr;
+      gap: 12px;
+      padding: 0 2px 6px 2px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+    }
+
+    .fix-target-row {
+      display: grid;
+      grid-template-columns: 72px 1fr 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 6px 2px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .fix-priority-cell {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fix-priority-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 24px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18);
+      color: #93C5FD;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .fix-name-cell {
+      font-size: clamp(0.84rem, 1.5vw, 0.92rem);
+      font-weight: 400;
+      color: rgba(241, 245, 249, 0.92);
+      line-height: 1.45;
+      min-width: 0;
+    }
+
+    .fix-target-cell {
+      font-size: clamp(0.82rem, 1.45vw, 0.9rem);
+      font-weight: 400;
+      color: #93C5FD;
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.45;
+      min-width: 0;
+    }
+
+    @media (max-width: 640px) {
+      .fix-target-header {
+        display: none;
+      }
+      .fix-target-row {
+        grid-template-columns: 36px 1fr;
+        gap: 4px 10px;
+        align-items: start;
+        padding: 6px 0;
+      }
+      .fix-priority-cell {
+        grid-row: span 2;
+        padding-top: 1px;
+      }
+      .fix-target-cell {
+        font-size: 0.8rem;
+      }
+    }
+
+    /* 4 Measurable Benefits Target Grid */
+    .benefits-target-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(10px, 1.8vw, 16px);
+      width: 100%;
+      margin-top: 16px;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 768px) {
+      .benefits-target-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .benefits-target-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+
+    .benefit-target-card {
+      background: var(--card-bg);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      border-radius: 14px;
+      padding: clamp(14px, 2.2vw, 20px) clamp(12px, 1.8vw, 16px);
+      text-align: center;
+      min-width: 0;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .benefit-target-value {
+      font-size: clamp(1.55rem, 3.6vw, 2.1rem);
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--emerald);
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .benefit-target-label {
+      font-size: clamp(0.8rem, 1.6vw, 0.88rem);
+      font-weight: 600;
+      color: #F8FAFC;
+      margin-top: 6px;
+      line-height: 1.3;
+    }
+
+    .benefit-target-desc {
+      font-size: clamp(0.74rem, 1.4vw, 0.8rem);
+      font-weight: 400;
+      color: rgba(203, 213, 225, 0.88);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .benefits-disclaimer {
+      margin-top: 12px;
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      line-height: 1.5;
+      opacity: 0.85;
+    }
+
     .circle-icon-red {
       background: rgba(239, 68, 68, 0.18);
       color: #F87171;
@@ -979,62 +1150,85 @@
     </section>
 
     <!-- Section 1: Losses (Bad Website & SEO) -->
+    <!-- Section 1: Potential Losses (3 Verifiable Indicators) -->
     <section class="audit-section" id="losses">
-      <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What you&rsquo;re losing from a bad website &amp; weak SEO</h2>
+      <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What these issues could be costing you</h2>
       <div class="clean-point-list">
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">55% urgent mobile callers bounce on slow load</p>
+          <p class="clean-point-text"><span class="loss-metric-val">6.5s</span> &mdash; Largest contentful paint</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">60%+ local DUI & defense clicks lost to SEO</p>
+          <p class="clean-point-text"><span class="loss-metric-val">45/100</span> &mdash; Mobile performance score</p>
         </div>
         <div class="clean-point-item">
           <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-          <p class="clean-point-text">35% private searchers exit without quick intake</p>
+          <p class="clean-point-text"><span class="loss-metric-val">3</span> &mdash; Critical opportunities to improve the visitor experience</p>
         </div>
       </div>
+      <p class="losses-note">
+        Slow loading and difficult navigation can create friction before a potential client contacts the firm.
+      </p>
     </section>
 
-    <!-- Section 2: Fixes (Numbered Question-Pattern Design) -->
+    <!-- Section 2: Fixes (3 Actionable Improvements with Numerical Targets) -->
     <section class="audit-section transition-section" id="fixes">
       <h2 class="section-heading">
-        <span class="heading-pill"></span> What we need to fix
+        <span class="heading-pill"></span> What we propose to fix
       </h2>
-      <div class="clean-point-list">
-        <div class="clean-point-item">
-          <span class="question-num" aria-hidden="true">1</span>
-          <p class="clean-point-text">Sub-0.6s lightweight edge rebuild</p>
+      <div class="fixes-table">
+        <div class="fix-target-header" aria-hidden="true">
+          <span>Priority</span>
+          <span>Proposed fix</span>
+          <span>Target</span>
         </div>
-        <div class="clean-point-item">
-          <span class="question-num" aria-hidden="true">2</span>
-          <p class="clean-point-text">Local criminal defense SEO & legal schema</p>
+        <div class="fix-target-row">
+          <div class="fix-priority-cell"><span class="fix-priority-badge">01</span></div>
+          <div class="fix-name-cell">Mobile-first optimization</div>
+          <div class="fix-target-cell">LCP &le; 2.5s</div>
         </div>
-        <div class="clean-point-item">
-          <span class="question-num" aria-hidden="true">3</span>
-          <p class="clean-point-text">24/7 tap-to-call bar & 60s private intake</p>
+        <div class="fix-target-row">
+          <div class="fix-priority-cell"><span class="fix-priority-badge">02</span></div>
+          <div class="fix-name-cell">Local SEO improvements</div>
+          <div class="fix-target-cell">Complete local SEO foundations</div>
+        </div>
+        <div class="fix-target-row">
+          <div class="fix-priority-cell"><span class="fix-priority-badge">03</span></div>
+          <div class="fix-name-cell">Consultation booking</div>
+          <div class="fix-target-cell">1-tap access to contact/booking</div>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: Benefits -->
+    <!-- Section 3: Benefits (4 Measurable Targets) -->
     <section class="audit-section" id="benefits">
-      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> Benefits you&rsquo;ll see once fixed</h2>
-      <div class="clean-point-list">
-        <div class="clean-point-item">
-          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">2x higher lead capture on 24/7 urgent calls</p>
+      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> What these improvements aim to deliver</h2>
+      <div class="benefits-target-grid">
+        <div class="benefit-target-card">
+          <div class="benefit-target-value">&le; 2.5s</div>
+          <div class="benefit-target-label">Loading target</div>
+          <div class="benefit-target-desc">Faster content visibility</div>
         </div>
-        <div class="clean-point-item">
-          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">+30% more defense clients from Google Search</p>
+        <div class="benefit-target-card">
+          <div class="benefit-target-value">3</div>
+          <div class="benefit-target-label">Priority fixes</div>
+          <div class="benefit-target-desc">Clear improvement roadmap</div>
         </div>
-        <div class="clean-point-item">
-          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-          <p class="clean-point-text">3x faster mobile trust that wins retainers</p>
+        <div class="benefit-target-card">
+          <div class="benefit-target-value">1-tap</div>
+          <div class="benefit-target-label">Contact access</div>
+          <div class="benefit-target-desc">Easier consultation requests</div>
+        </div>
+        <div class="benefit-target-card">
+          <div class="benefit-target-value">24/7</div>
+          <div class="benefit-target-label">Lead accessibility</div>
+          <div class="benefit-target-desc">Contact options available anytime</div>
         </div>
       </div>
+      <p class="benefits-disclaimer">
+        Targets and proposed functionality based on technical benchmarks, not guaranteed business outcomes.
+      </p>
     </section>
 
     <!-- Section 4: The New Design (Mockup Frame) -->
@@ -1066,7 +1260,7 @@
     <!-- Pitch Paragraph on top of founder section -->
     <div class="booking-pitch-wrap">
       <p class="booking-pitch-text">
-        We already fixed every critical issue in your new prototype and are ready to walk you through it.
+        We&rsquo;ve put together a concept addressing the key issues. Let&rsquo;s walk through what&rsquo;s changing and how it could improve your firm&rsquo;s online presence.
       </p>
     </div>
 
@@ -1084,7 +1278,7 @@
         <div class="founder-quote-content">
           <div class="quote-mark">&ldquo;</div>
           <blockquote class="founder-quote-text">
-            It takes less than <u>3 minutes</u> to show what is bottlenecking your website and walk you through the fixes. Would you rather take 3 minutes to eliminate these leaks and <span class="text-highlight">3x your results</span>, or let qualified leads slip away? <u>No commitment, no cost</u>.
+            It takes less than <u>3 minutes</u> to show what is creating friction on your website and walk you through our proposed concept. <u>No commitment, no cost</u>.
           </blockquote>
           <div class="founder-quote-actions">
             <a href="https://cal.com/inkash-n5ihxh/30min" target="_blank" rel="noopener noreferrer" class="btn-primary">
