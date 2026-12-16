@@ -167,6 +167,21 @@
       font-size: 0.82rem;
     }
 
+    @media (max-width: 480px) {
+      .header-inner {
+        gap: 8px;
+      }
+      .header-menu {
+        gap: 5px;
+      }
+      .menu-item {
+        font-size: 0.74rem;
+      }
+      .menu-arrow {
+        font-size: 0.7rem;
+      }
+    }
+
     /* Hero Section */
     .hero {
       width: 100%;
@@ -313,6 +328,10 @@
       flex-shrink: 0;
     }
 
+    .heading-pill-red {
+      background: var(--crimson);
+    }
+
     .heading-pill-green {
       background: var(--emerald);
     }
@@ -372,10 +391,10 @@
 
     .accordion-title {
       font-size: clamp(1rem, 2.2vw, 1.12rem);
-      font-weight: 600;
+      font-weight: 400;
       color: #F8FAFC;
       line-height: 1.5;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.005em;
       word-break: break-word;
       min-width: 0;
       margin: 0;
@@ -914,9 +933,11 @@
           <a href="https://cndefenders.com/" target="_blank" rel="noopener noreferrer" class="company-name">Chartier & Nyamfukudza, P.L.C.</a>
         </div>
         <nav class="header-menu">
-          <a href="#issues" class="menu-item">Issues</a>
+          <a href="#losses" class="menu-item">Losses</a>
           <span class="menu-arrow">&rarr;</span>
           <a href="#fixes" class="menu-item">Fixes</a>
+          <span class="menu-arrow">&rarr;</span>
+          <a href="#benefits" class="menu-item">Benefits</a>
         </nav>
       </div>
     </header>
@@ -957,175 +978,175 @@
       </div>
     </section>
 
-    <!-- Section 1: Problems / Leaks -->
-    <section class="audit-section" id="issues">
-      <h2 class="section-heading"><span class="heading-pill"></span> Also, we found these critical leaks</h2>
+    <!-- Section 1: Losses (Bad Website & SEO) -->
+    <section class="audit-section" id="losses">
+      <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What you&rsquo;re losing from a bad website &amp; weak SEO</h2>
       <div class="accordion-list">
-        <details class="audit-accordion" name="issues-accordion" open>
+        <details class="audit-accordion" name="losses-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">No instant 24/7 jail & arraignment dialer</span>
+              <span class="accordion-title">Losing late-night arrest & bail retainers to slow mobile loading</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Families searching late at night after an arrest need immediate phone access. Without a sticky emergency call trigger, they move straight to a competitor who looks ready to answer.</div>
+          <div class="accordion-body">When a family searches in a panic and your site takes 5–6 seconds to load without an instant call bar, they immediately dial the next defense lawyer on Google.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Slow 5.9s mobile load time</span>
+              <span class="accordion-title">Losing local DUI/OWI & felony search traffic from poor SEO structure</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Panicking searchers on mobile data will not wait 6 seconds for a blank screen to render. Every extra second of load time sharply increases bounce rates.</div>
+          <div class="accordion-body">Weak heading structure, missing legal schema, and failing mobile speed scores cause Google to rank faster competing defense firms ahead of you.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Missing emergency bond & bail inquiry funnel</span>
+              <span class="accordion-title">Losing urgent inquiries from confusing multi-page navigation</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Generic 'Contact Us' forms feel slow and impersonal during a legal crisis. Visitors need a clear, confidential way to request immediate defense help.</div>
+          <div class="accordion-body">Stressed visitors on smartphones struggle to find specific charge pages or a private way to reach out, causing high mobile bounce rates.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Heavy courthouse banner image bloat</span>
+              <span class="accordion-title">Losing client confidence due to an outdated design and buried credentials</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Uncompressed hero graphics delay the first meaningful paint and push your headline and phone number out of view on smaller phone screens.</div>
+          <div class="accordion-body">When someone's freedom is at stake, an old website that hides your trial honors and Michigan bar track record weakens immediate trust.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Buried state bar credentials and trial honors</span>
+              <span class="accordion-title">Losing discreet prospects who prefer a quick private triage over calling</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">When someone's freedom is on the line, they look for immediate courtroom authority. Hiding your trial track record and bar credentials weakens trust.</div>
-        </details>
-        <details class="audit-accordion" name="issues-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Confusing multi-page navigation</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Overcrowded menus make it difficult for stressed mobile visitors to find the exact charge category (OWI/DUI, felony, misdemeanor) they need help with.</div>
+          <div class="accordion-body">Many accused individuals search from work or around family—without a fast, confidential 1-minute case form, they leave without contacting you.</div>
         </details>
       </div>
     </section>
 
-    <!-- Section 2: Questions -->
-    <section class="audit-section transition-section" id="questions">
+    <!-- Section 2: Fixes (Numbered Question-Pattern Design) -->
+    <section class="audit-section transition-section" id="fixes">
       <h2 class="section-heading">
-        <span class="heading-pill"></span> The audit has raised these questions
+        <span class="heading-pill"></span> What we need to fix
       </h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="questions-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">1</span>
-              <span class="accordion-title">Can a distressed family member tap to call your emergency defense line in under 5 seconds?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Criminal defense inquiries are time-critical. Any delay in loading or locating your phone number sends urgent retainers directly to rival firms.</div>
-        </details>
-        <details class="audit-accordion" name="questions-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">2</span>
-              <span class="accordion-title">Are prospects facing arrest leaving your site because pages take over 5 seconds to load?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Google data shows mobile bounce probability jumps dramatically after 3 seconds. A slow mobile site silently drains your paid and organic search traffic.</div>
-        </details>
-        <details class="audit-accordion" name="questions-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">3</span>
-              <span class="accordion-title">Is lack of an instant confidential case triage costing you high-stakes retainers every month?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Many prospects prefer submitting a discreet 60-second case summary before calling. Without a fast, private intake flow, those leads leave without reaching out.</div>
-        </details>
-      </div>
-    </section>
-
-    <!-- Section 3: Fixes -->
-    <section class="audit-section" id="fixes">
-      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> This is how we fixed them</h2>
       <div class="accordion-list">
         <details class="audit-accordion" name="fixes-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Pre-rendered <span class="text-highlight">ultra-fast edge</span> architecture</span>
+              <span class="question-num" aria-hidden="true">1</span>
+              <span class="accordion-title">Deploy a lightweight edge-hosted build with 0.6s mobile load time</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">We rebuild your site on a lightweight, edge-delivered stack so pages open instantly—even on weak cellular signals outside courthouses or jails.</div>
+          <div class="accordion-body">Strip out heavy courthouse banner bloat and legacy scripts so your site opens instantly even on weak cellular signals.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Sub-second <span class="text-highlight">0.6s mobile load</span> speed</span>
+              <span class="question-num" aria-hidden="true">2</span>
+              <span class="accordion-title">Optimize technical & local criminal defense SEO signals</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Optimized media and streamlined code eliminate mobile lag, keeping high-intent visitors on your page instead of hitting the back button.</div>
+          <div class="accordion-body">Configure clean LegalService schema, local court/county relevance, and green Core Web Vitals to strengthen organic and Map Pack rankings.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Sticky 24/7 urgent arraignment call bar</span>
+              <span class="question-num" aria-hidden="true">3</span>
+              <span class="accordion-title">Add a sticky 24/7 emergency arraignment tap-to-call bar</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">A high-contrast, one-tap call action remains visible as visitors scroll, making it effortless for families to reach your defense line immediately.</div>
+          <div class="accordion-body">Keep your emergency defense number permanently accessible at the bottom or top of mobile screens for immediate one-tap dialing.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Confidential 1-minute arrest case evaluation</span>
+              <span class="question-num" aria-hidden="true">4</span>
+              <span class="accordion-title">Surface trial honors, case dismissals, and bar credentials above the fold</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">A discreet, mobile-friendly triage form captures charge type, court location, and callback number in under a minute.</div>
+          <div class="accordion-body">Show anxious families your courtroom authority immediately on arrival so they feel safe choosing your defense team.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Prominent courtroom defense credentials</span>
+              <span class="question-num" aria-hidden="true">5</span>
+              <span class="accordion-title">Install a confidential 60-second arrest & charge evaluation funnel</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Your trial experience, Michigan bar honors, and defense results sit right above the fold to reassure stressed families immediately.</div>
+          <div class="accordion-body">Let prospects discreetly submit charge type, court location, and preferred callback time in seconds.</div>
         </details>
-        <details class="audit-accordion" name="fixes-accordion">
+      </div>
+    </section>
+
+    <!-- Section 3: Benefits -->
+    <section class="audit-section" id="benefits">
+      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> Benefits you&rsquo;ll see once fixed</h2>
+      <div class="accordion-list">
+        <details class="audit-accordion" name="benefits-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Direct encrypted consultation scheduling</span>
+              <span class="accordion-title">Capture more urgent 24/7 defense retainers before competitors answer</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Prospective clients can lock in a confidential consultation slot directly on your calendar without endless back-and-forth phone tag.</div>
+          <div class="accordion-body">Sub-second loading paired with a sticky call trigger ensures distressed callers reach your firm first.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Stronger Google visibility for high-intent Michigan defense searches</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Technical SEO fixes and fast mobile performance help you rank higher for OWI, felony, and criminal defense queries.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Higher inquiry volume from discreet mobile visitors</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">A fast, private 60-second case evaluation converts prospects who aren't ready to speak aloud on the phone yet.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Immediate courtroom authority from the very first screen</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">A crisp, commanding web presence reinforces your reputation as a serious Michigan trial attorney.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Faster consultation booking with less intake phone tag</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Direct encrypted scheduling locks qualified defense clients onto your calendar automatically.</div>
         </details>
       </div>
     </section>

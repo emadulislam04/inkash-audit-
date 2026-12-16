@@ -167,6 +167,21 @@
       font-size: 0.82rem;
     }
 
+    @media (max-width: 480px) {
+      .header-inner {
+        gap: 8px;
+      }
+      .header-menu {
+        gap: 5px;
+      }
+      .menu-item {
+        font-size: 0.74rem;
+      }
+      .menu-arrow {
+        font-size: 0.7rem;
+      }
+    }
+
     /* Hero Section */
     .hero {
       width: 100%;
@@ -313,6 +328,10 @@
       flex-shrink: 0;
     }
 
+    .heading-pill-red {
+      background: var(--crimson);
+    }
+
     .heading-pill-green {
       background: var(--emerald);
     }
@@ -372,10 +391,10 @@
 
     .accordion-title {
       font-size: clamp(1rem, 2.2vw, 1.12rem);
-      font-weight: 600;
+      font-weight: 400;
       color: #F8FAFC;
       line-height: 1.5;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.005em;
       word-break: break-word;
       min-width: 0;
       margin: 0;
@@ -914,9 +933,11 @@
           <a href="http://www.dbsattorneys.com/" target="_blank" rel="noopener noreferrer" class="company-name">Davis Burket Savage Listman Taylor, PLC</a>
         </div>
         <nav class="header-menu">
-          <a href="#issues" class="menu-item">Issues</a>
+          <a href="#losses" class="menu-item">Losses</a>
           <span class="menu-arrow">&rarr;</span>
           <a href="#fixes" class="menu-item">Fixes</a>
+          <span class="menu-arrow">&rarr;</span>
+          <a href="#benefits" class="menu-item">Benefits</a>
         </nav>
       </div>
     </header>
@@ -957,175 +978,175 @@
       </div>
     </section>
 
-    <!-- Section 1: Problems / Leaks -->
-    <section class="audit-section" id="issues">
-      <h2 class="section-heading"><span class="heading-pill"></span> Also, we found these critical leaks</h2>
+    <!-- Section 1: Losses (Bad Website & SEO) -->
+    <section class="audit-section" id="losses">
+      <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What you&rsquo;re losing from a bad website &amp; weak SEO</h2>
       <div class="accordion-list">
-        <details class="audit-accordion" name="issues-accordion" open>
+        <details class="audit-accordion" name="losses-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">No 24/7 accident hotline dialer</span>
+              <span class="accordion-title">Losing urgent crash calls to faster local competitors</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Crash victims searching on their phones right after an accident need a sticky, one-tap way to call immediately. Without it, urgent callers hit the back button and dial the next firm on Google.</div>
+          <div class="accordion-body">Because your mobile site loads in over 6 seconds without a sticky 24/7 tap-to-call dialer, injured victims hit the back button and call the next firm on Google.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Unoptimized 3.2MB stock photo banner</span>
+              <span class="accordion-title">Losing page-one Google & Maps rankings from weak local SEO</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Oversized hero images stall mobile rendering for over 6 seconds on cellular connections. Over half of mobile visitors abandon a legal site before the page finishes loading.</div>
+          <div class="accordion-body">Missing personal injury schema, slow Core Web Vitals, and thin local service signals push your firm below competing Michigan injury attorneys in local search.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Missing prominent zero-fee guarantee</span>
+              <span class="accordion-title">Losing qualified auto & slip-and-fall retainers from buried trust proof</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Injured prospects hesitate to reach out when they worry about upfront legal costs. Burying your 'No Fee Unless We Win' promise below the fold causes high-intent leads to drop off.</div>
+          <div class="accordion-body">When your zero-fee guarantee and past settlement results are hidden below the fold on an outdated layout, hesitant victims leave before requesting a case review.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">No tap-to-call mobile sticky header</span>
+              <span class="accordion-title">Losing paid & organic mobile traffic to bloated page lag</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Forcing mobile visitors to hunt through a menu or scroll to the footer to find your phone number adds unnecessary friction during high-stress moments.</div>
+          <div class="accordion-body">Uncompressed stock images and legacy WordPress plugins stall mobile rendering, wasting a large share of the visitors already clicking your Google listing.</div>
         </details>
-        <details class="audit-accordion" name="issues-accordion">
+        <details class="audit-accordion" name="losses-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Bloated legacy WordPress plugins</span>
+              <span class="accordion-title">Losing after-hours injury leads with no instant intake path</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Dozens of outdated scripts block the main browser thread, making buttons and intake forms feel sluggish or unresponsive on smartphones.</div>
-        </details>
-        <details class="audit-accordion" name="issues-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Missing settlement recovery case proof</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Without visible case results and client reviews near the top of the page, prospective clients have no immediate reason to trust your firm over competing personal injury attorneys.</div>
+          <div class="accordion-body">Accidents happen nights and weekends—without a quick 3-step mobile case evaluator, prospects close the tab instead of waiting until Monday morning.</div>
         </details>
       </div>
     </section>
 
-    <!-- Section 2: Questions -->
-    <section class="audit-section transition-section" id="questions">
+    <!-- Section 2: Fixes (Numbered Question-Pattern Design) -->
+    <section class="audit-section transition-section" id="fixes">
       <h2 class="section-heading">
-        <span class="heading-pill"></span> The audit has raised these questions
+        <span class="heading-pill"></span> What we need to fix
       </h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="questions-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">1</span>
-              <span class="accordion-title">Can injured Michigan auto accident victims tap to call your team in under 5 seconds?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Right now, mobile visitors have to wait for heavy assets to load and scroll to locate a clickable phone button. In personal injury, the first firm that answers usually signs the case.</div>
-        </details>
-        <details class="audit-accordion" name="questions-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">2</span>
-              <span class="accordion-title">Are mobile injury clients bouncing to competitor firms before reading your track record?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">When a mobile page scores under 50/100 and takes 5+ seconds to paint, prospective clients assume the firm is outdated and immediately click the next Google Maps result.</div>
-        </details>
-        <details class="audit-accordion" name="questions-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">3</span>
-              <span class="accordion-title">Is a slow 6.2s mobile paint costing your practice tens of thousands in retainer fees?</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Even losing 1 or 2 qualified auto or slip-and-fall cases per month to mobile friction represents a massive revenue leak that a fast, conversion-focused redesign fixes immediately.</div>
-        </details>
-      </div>
-    </section>
-
-    <!-- Section 3: Fixes -->
-    <section class="audit-section" id="fixes">
-      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> This is how we fixed them</h2>
       <div class="accordion-list">
         <details class="audit-accordion" name="fixes-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Pre-rendered <span class="text-highlight">ultra-fast edge</span> architecture</span>
+              <span class="question-num" aria-hidden="true">1</span>
+              <span class="accordion-title">Rebuild on ultra-fast edge architecture for sub-second mobile speed</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">We replace heavy legacy templates with clean, edge-cached pages that load instantaneously across Michigan on both Wi-Fi and 4G/5G networks.</div>
+          <div class="accordion-body">Replace heavy legacy templates and oversized banners with compressed WebP/AVIF media and zero render-blocking scripts so pages paint in under 1 second.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Sub-second <span class="text-highlight">0.7s mobile load</span> speed</span>
+              <span class="question-num" aria-hidden="true">2</span>
+              <span class="accordion-title">Implement full Michigan personal injury local SEO & legal schema</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Next-gen WebP/AVIF image compression and zero render-blocking scripts bring your Largest Contentful Paint under 1 second so visitors stay engaged.</div>
+          <div class="accordion-body">Add structured Attorney/LegalService schema, clean H1–H3 hierarchy, fast Core Web Vitals, and city-targeted practice signals so Google ranks you higher.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Sticky 1-tap emergency accident dialer</span>
+              <span class="question-num" aria-hidden="true">3</span>
+              <span class="accordion-title">Anchor a sticky 1-tap emergency accident dialer on mobile</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">A clean, always-accessible call button stays anchored on mobile screens so injured prospects can connect with your intake team with a single thumb tap.</div>
+          <div class="accordion-body">Keep a high-contrast tap-to-call button reachable by thumb on every screen so urgent callers connect with your intake line in one tap.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">High-trust contingency fee guarantee banner</span>
+              <span class="question-num" aria-hidden="true">4</span>
+              <span class="accordion-title">Move your No-Win-No-Fee guarantee and case results above the fold</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Your 'No Win, No Fee' promise and verified settlement highlights are placed right above the fold to eliminate hesitation and build instant credibility.</div>
+          <div class="accordion-body">Display your contingency fee promise, reviews, and settlement highlights right at the top of the page to build instant authority.</div>
         </details>
         <details class="audit-accordion" name="fixes-accordion">
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Streamlined 3-step injury evaluation funnel</span>
+              <span class="question-num" aria-hidden="true">5</span>
+              <span class="accordion-title">Replace long contact forms with a frictionless 3-step case evaluator</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">We replace intimidating long contact forms with a frictionless 3-step case evaluator that doubles mobile form completions.</div>
+          <div class="accordion-body">Guide injured visitors through incident type, date, and callback number in under 45 seconds to dramatically lift mobile submissions.</div>
         </details>
-        <details class="audit-accordion" name="fixes-accordion">
+      </div>
+    </section>
+
+    <!-- Section 3: Benefits -->
+    <section class="audit-section" id="benefits">
+      <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> Benefits you&rsquo;ll see once fixed</h2>
+      <div class="accordion-list">
+        <details class="audit-accordion" name="benefits-accordion" open>
           <summary class="accordion-summary">
             <span class="accordion-summary-left">
               <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Clean local personal injury schema markup</span>
+              <span class="accordion-title">2x more inbound injury calls & consultation requests from existing traffic</span>
             </span>
             <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </summary>
-          <div class="accordion-body">Structured legal schema helps Google Search, Google Maps, and AI search engines accurately surface your firm for high-intent local injury queries.</div>
+          <div class="accordion-body">Eliminating 6-second mobile lag and adding 1-tap calling converts the high-intent visitors already finding your firm.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Higher Google Maps & organic search visibility across Michigan</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Passing Core Web Vitals with clean legal schema helps your firm climb above slower local competitors for high-value injury keywords.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Instant credibility that wins higher-value retainers</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">A sharp, modern design with above-the-fold settlement proof reassures accident victims that your firm can take on major insurers.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">24/7 lead capture even when your office phones are closed</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">Mobile-first case evaluation captures urgent accident inquiries overnight and on weekends so leads never go cold.</div>
+        </details>
+        <details class="audit-accordion" name="benefits-accordion">
+          <summary class="accordion-summary">
+            <span class="accordion-summary-left">
+              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+              <span class="accordion-title">Lower cost per signed case on both organic SEO and ads</span>
+            </span>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="accordion-body">When your landing page loads fast and converts cleanly, every click from Google Search or Local Services Ads produces a higher return.</div>
         </details>
       </div>
     </section>
