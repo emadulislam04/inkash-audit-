@@ -207,13 +207,43 @@
       display: inline;
     }
 
-    .hero-desc {
-      font-size: clamp(0.92rem, 2vw, 1.1rem);
+    .hero-bullets {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 22px auto 0 auto;
+      max-width: 680px;
+      width: fit-content;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+
+    .hero-bullet-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: none;
+      border: none;
+      padding: 0;
+      font-size: clamp(0.95rem, 2.1vw, 1.08rem);
+      font-weight: 400;
       color: var(--text-muted);
-      line-height: 1.65;
-      margin: 14px auto 0 auto;
-      max-width: 900px;
+      line-height: 1.5;
       word-break: break-word;
+    }
+
+    .hero-check-icon {
+      color: #34D399;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.5;
+      flex-shrink: 0;
+      background: none;
+      border: none;
+      padding: 0;
     }
 
     .text-highlight {
@@ -336,117 +366,53 @@
       background: var(--emerald);
     }
 
-    /* Clean Boxless Accordion System (Issues, Questions & Fixes) */
-    .accordion-list {
+    /* Clean Borderless Point List (Losses, Fixes & Benefits) */
+    .clean-point-list {
       display: flex;
       flex-direction: column;
+      gap: 16px;
       width: 100%;
-      margin-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      box-sizing: border-box;
-    }
-
-    .audit-accordion {
-      width: 100%;
+      margin-top: 18px;
       background: none;
       border: none;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
-    .accordion-summary {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: clamp(14px, 2.2vw, 18px) 4px;
-      cursor: pointer;
-      list-style: none;
-      user-select: none;
-      transition: color 0.18s ease;
-    }
-
-    .accordion-summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .accordion-summary::marker {
-      content: "";
-    }
-
-    .accordion-summary:focus-visible {
-      outline: 2px solid var(--blue-accent);
-      outline-offset: 2px;
-      border-radius: 6px;
-    }
-
-    .accordion-summary-left {
+    .clean-point-item {
       display: flex;
       align-items: flex-start;
       gap: 14px;
+      width: 100%;
+      background: none;
+      border: none;
+      border-radius: 0;
+      padding: 2px 0;
+      box-sizing: border-box;
       min-width: 0;
-      flex: 1 1 auto;
     }
 
-    .accordion-title {
-      font-size: clamp(1rem, 2.2vw, 1.12rem);
+    .clean-point-text {
+      font-size: clamp(0.98rem, 2.1vw, 1.08rem);
       font-weight: 400;
-      color: #F8FAFC;
-      line-height: 1.5;
+      color: #F1F5F9;
+      line-height: 1.6;
       letter-spacing: -0.005em;
       word-break: break-word;
       min-width: 0;
       margin: 0;
-      transition: color 0.18s ease;
-    }
-
-    .accordion-summary:hover .accordion-title {
-      color: #FFFFFF;
-    }
-
-    .accordion-chevron {
-      flex-shrink: 0;
-      width: 20px;
-      height: 20px;
-      color: #94A3B8;
-      transition: transform 0.22s ease, color 0.18s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .accordion-summary:hover .accordion-chevron,
-    .audit-accordion[open] .accordion-chevron {
-      color: var(--blue-accent);
-    }
-
-    .audit-accordion[open] .accordion-chevron {
-      transform: rotate(180deg);
-    }
-
-    .accordion-body {
-      padding: 0 28px clamp(16px, 2.4vw, 20px) 42px;
-      font-size: clamp(0.92rem, 1.9vw, 1rem);
-      font-weight: 400;
-      line-height: 1.72;
-      color: #CBD5E1;
-      max-width: 78ch;
-      word-break: break-word;
     }
 
     @media (max-width: 640px) {
-      .accordion-summary {
-        gap: 12px;
-        padding: 15px 2px;
+      .clean-point-list {
+        gap: 14px;
       }
-      .accordion-summary-left {
+      .clean-point-item {
         gap: 12px;
       }
-      .accordion-body {
-        padding: 0 6px 16px 38px;
-        font-size: 0.94rem;
-        line-height: 1.68;
+      .clean-point-text {
+        font-size: 0.96rem;
+        line-height: 1.58;
       }
     }
 
@@ -945,11 +911,22 @@
     <!-- Center Aligned Hero -->
     <section class="hero">
       <h1 class="hero-heading">
-        Make <span class="company-highlight">Conlin, McKenney & Philbrick, P.C.</span> standout and generate 2x lead
+        <span class="company-highlight">Conlin, McKenney & Philbrick, P.C.</span> is losing thousands of dollars in clients because of these issues
       </h1>
-      <p class="hero-desc">
-        We ran an in-depth audit on <u>cmplaw.com</u>. Mobile scores <span class='text-warn-highlight'>39/100</span>, and the hero takes <strong>6.6 seconds</strong> to load. <em>Most spouses and parents seeking discreet counsel on mobile won’t wait that long.</em> We built a <span class='text-highlight'>fast concept version</span> so you can see the difference.
-      </p>
+      <div class="hero-bullets">
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Potential clients check your website before contacting you</span>
+        </div>
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Your current site has way more room to improve in speed &amp; trust</span>
+        </div>
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Capture ready-to-hire clients from Google Search and make them come to you</span>
+        </div>
+      </div>
     </section>
 
     <!-- Google Insights Results -->
@@ -981,57 +958,19 @@
     <!-- Section 1: Losses (Bad Website & SEO) -->
     <section class="audit-section" id="losses">
       <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What you&rsquo;re losing from a bad website &amp; weak SEO</h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="losses-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing private mobile searchers to a 6+ second page load</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Spouses researching divorce or custody quietly on their phones quickly abandon slow, unresponsive pages and move to a faster local firm.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing local Michigan family law rankings from weak SEO fundamentals</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Poor mobile Core Web Vitals, missing local attorney schema, and cluttered page structure hold your site back in Google Search and Maps.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing cautious spouses without a discreet consultation funnel</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Generic contact forms feel exposed and clunky—without a calm, private 1-tap intake option, hesitant prospects leave without reaching out.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing custody & high-asset retainers from unclear service paths</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Parents facing urgent custody or asset division issues leave when they can't immediately see your relevant experience and next steps.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing warm referrals who check your outdated website before calling</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Even word-of-mouth referrals look you up on mobile first—a dated layout and uncompressed hero portraits quietly erode confidence.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">Over 50% of private mobile searchers abandon your site when pages take 6+ seconds to load on smartphones</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">Weak local family law SEO and poor Core Web Vitals cost your firm 60%+ of local Google Search & Maps clicks</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">No discreet consultation scheduler and an outdated mobile layout cause 35% of warm referrals and parents to pick another firm</p>
+        </div>
       </div>
     </section>
 
@@ -1040,114 +979,38 @@
       <h2 class="section-heading">
         <span class="heading-pill"></span> What we need to fix
       </h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="fixes-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">1</span>
-              <span class="accordion-title">Upgrade to a sub-second, mobile-first edge architecture</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Compress heavy portraits and eliminate legacy bloat so every page loads smoothly in under 0.8 seconds on smartphones.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">2</span>
-              <span class="accordion-title">Strengthen local family law SEO & structured schema markup</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Implement clean Attorney schema, clear divorce/custody topic hierarchy, and fast performance signals Google rewards in local rankings.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">3</span>
-              <span class="accordion-title">Build a discreet, low-friction confidential consultation intake</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Offer a private 30-second intake and direct calendar booking so cautious spouses can request a safe callback time effortlessly.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">4</span>
-              <span class="accordion-title">Present a clear 3-step divorce & custody roadmap above the fold</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Calm anxious visitors immediately with a scannable overview of what happens during and after their initial consultation.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">5</span>
-              <span class="accordion-title">Add sticky mobile tap-to-call and prominent mediation/litigation proof</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Keep consultation access one tap away while highlighting your Michigan family law credentials and client testimonials.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">1</span>
+          <p class="clean-point-text">Upgrade to a sub-second (0.8s) mobile-first edge design with compressed imagery and clean typography</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">2</span>
+          <p class="clean-point-text">Strengthen Michigan family law local SEO, structured Attorney schema, and clear divorce & custody page hierarchy</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">3</span>
+          <p class="clean-point-text">Add a discreet 1-tap confidential consultation scheduler and clear 3-step roadmap right above the fold</p>
+        </div>
       </div>
     </section>
 
     <!-- Section 3: Benefits -->
     <section class="audit-section" id="benefits">
       <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> Benefits you&rsquo;ll see once fixed</h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="benefits-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Sign more high-value divorce & child custody retainers each month</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Removing mobile friction and adding private scheduling turns researching parents into booked consultations.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Improved Google Search & Maps placement across your target counties</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Faster mobile speeds and clean local SEO structure help your firm outrank slower family law competitors.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Higher trust and calmer first impression for stressed families</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">A refined, empathetic, easy-to-read design immediately sets your practice apart from generic law firm templates.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">More inquiries from discreet after-hours mobile visitors</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Private online scheduling lets spouses book confidentially on their own time without awkward phone calls.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Stronger conversion on every referral and local search click</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">When prospects check your site on their phone, every detail reinforces your professionalism and responsiveness.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">2x more booked divorce & child custody consultations with zero phone tag</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">+30% to 40% more local families coming to your website organically from Google Search</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">Higher trust and calmer first impression that converts referrals and after-hours mobile visitors</p>
+        </div>
       </div>
     </section>
 

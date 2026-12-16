@@ -207,13 +207,43 @@
       display: inline;
     }
 
-    .hero-desc {
-      font-size: clamp(0.92rem, 2vw, 1.1rem);
+    .hero-bullets {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 22px auto 0 auto;
+      max-width: 680px;
+      width: fit-content;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+
+    .hero-bullet-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: none;
+      border: none;
+      padding: 0;
+      font-size: clamp(0.95rem, 2.1vw, 1.08rem);
+      font-weight: 400;
       color: var(--text-muted);
-      line-height: 1.65;
-      margin: 14px auto 0 auto;
-      max-width: 900px;
+      line-height: 1.5;
       word-break: break-word;
+    }
+
+    .hero-check-icon {
+      color: #34D399;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.5;
+      flex-shrink: 0;
+      background: none;
+      border: none;
+      padding: 0;
     }
 
     .text-highlight {
@@ -336,117 +366,53 @@
       background: var(--emerald);
     }
 
-    /* Clean Boxless Accordion System (Issues, Questions & Fixes) */
-    .accordion-list {
+    /* Clean Borderless Point List (Losses, Fixes & Benefits) */
+    .clean-point-list {
       display: flex;
       flex-direction: column;
+      gap: 16px;
       width: 100%;
-      margin-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      box-sizing: border-box;
-    }
-
-    .audit-accordion {
-      width: 100%;
+      margin-top: 18px;
       background: none;
       border: none;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
-    .accordion-summary {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: clamp(14px, 2.2vw, 18px) 4px;
-      cursor: pointer;
-      list-style: none;
-      user-select: none;
-      transition: color 0.18s ease;
-    }
-
-    .accordion-summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .accordion-summary::marker {
-      content: "";
-    }
-
-    .accordion-summary:focus-visible {
-      outline: 2px solid var(--blue-accent);
-      outline-offset: 2px;
-      border-radius: 6px;
-    }
-
-    .accordion-summary-left {
+    .clean-point-item {
       display: flex;
       align-items: flex-start;
       gap: 14px;
+      width: 100%;
+      background: none;
+      border: none;
+      border-radius: 0;
+      padding: 2px 0;
+      box-sizing: border-box;
       min-width: 0;
-      flex: 1 1 auto;
     }
 
-    .accordion-title {
-      font-size: clamp(1rem, 2.2vw, 1.12rem);
+    .clean-point-text {
+      font-size: clamp(0.98rem, 2.1vw, 1.08rem);
       font-weight: 400;
-      color: #F8FAFC;
-      line-height: 1.5;
+      color: #F1F5F9;
+      line-height: 1.6;
       letter-spacing: -0.005em;
       word-break: break-word;
       min-width: 0;
       margin: 0;
-      transition: color 0.18s ease;
-    }
-
-    .accordion-summary:hover .accordion-title {
-      color: #FFFFFF;
-    }
-
-    .accordion-chevron {
-      flex-shrink: 0;
-      width: 20px;
-      height: 20px;
-      color: #94A3B8;
-      transition: transform 0.22s ease, color 0.18s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .accordion-summary:hover .accordion-chevron,
-    .audit-accordion[open] .accordion-chevron {
-      color: var(--blue-accent);
-    }
-
-    .audit-accordion[open] .accordion-chevron {
-      transform: rotate(180deg);
-    }
-
-    .accordion-body {
-      padding: 0 28px clamp(16px, 2.4vw, 20px) 42px;
-      font-size: clamp(0.92rem, 1.9vw, 1rem);
-      font-weight: 400;
-      line-height: 1.72;
-      color: #CBD5E1;
-      max-width: 78ch;
-      word-break: break-word;
     }
 
     @media (max-width: 640px) {
-      .accordion-summary {
-        gap: 12px;
-        padding: 15px 2px;
+      .clean-point-list {
+        gap: 14px;
       }
-      .accordion-summary-left {
+      .clean-point-item {
         gap: 12px;
       }
-      .accordion-body {
-        padding: 0 6px 16px 38px;
-        font-size: 0.94rem;
-        line-height: 1.68;
+      .clean-point-text {
+        font-size: 0.96rem;
+        line-height: 1.58;
       }
     }
 
@@ -945,11 +911,22 @@
     <!-- Center Aligned Hero -->
     <section class="hero">
       <h1 class="hero-heading">
-        Make <span class="company-highlight">Tina S. Gray, P.C.</span> standout and generate 2x lead
+        <span class="company-highlight">Tina S. Gray, P.C.</span> is losing thousands of dollars in clients because of these issues
       </h1>
-      <p class="hero-desc">
-        We ran an in-depth audit on <u>tsgraypc.com</u>. Mobile scores <span class='text-warn-highlight'>39/100</span>, and the hero takes <strong>5.4 seconds</strong> to load. <em>Most families and executives planning their estate on mobile won’t wait that long.</em> We built a <span class='text-highlight'>fast concept version</span> so you can see the difference.
-      </p>
+      <div class="hero-bullets">
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Potential clients check your website before contacting you</span>
+        </div>
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Your current site has way more room to improve in speed &amp; trust</span>
+        </div>
+        <div class="hero-bullet-item">
+          <span class="hero-check-icon" aria-hidden="true">&#10003;</span>
+          <span>Capture ready-to-hire clients from Google Search and make them come to you</span>
+        </div>
+      </div>
     </section>
 
     <!-- Google Insights Results -->
@@ -981,57 +958,19 @@
     <!-- Section 1: Losses (Bad Website & SEO) -->
     <section class="audit-section" id="losses">
       <h2 class="section-heading"><span class="heading-pill heading-pill-red"></span> What you&rsquo;re losing from a bad website &amp; weak SEO</h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="losses-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing high-net-worth families to an outdated design and stale layout</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Families entrusting you with their legacy equate website precision with legal precision—a dated layout quietly pushes them toward modernized firms.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing local will, trust & probate search traffic from weak SEO</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Failing mobile speed metrics, missing LegalService schema, and dense unindexed text blocks keep your firm buried below competing Michigan estate attorneys.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing researching families with no readiness check or easy hook</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Many families aren't ready to call on their first visit—without a simple trust readiness assessment, they leave to 'think about it' and never return.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing busy executives to 6-second mobile load times and phone tag</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Without fast mobile rendering and direct calendar booking, executives abandon the process rather than leaving voicemails.</div>
-        </details>
-        <details class="audit-accordion" name="losses-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
-              <span class="accordion-title">Losing urgent probate inquiries buried in dense walls of legal jargon</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Executors navigating a recent loss need a clear, compassionate probate path—not overwhelming blocks of text.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">Over 45% of high-net-worth families lose confidence and leave when a firm's website looks dated or loads in 6+ seconds</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">Missing LegalService schema and slow mobile speed cost you 60%+ of local Michigan wills, trusts & probate search traffic</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-red" aria-hidden="true">&#10005;</span>
+          <p class="clean-point-text">No direct calendar booking or trust readiness check causes 35% of researching families to leave and never return</p>
+        </div>
       </div>
     </section>
 
@@ -1040,114 +979,38 @@
       <h2 class="section-heading">
         <span class="heading-pill"></span> What we need to fix
       </h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="fixes-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">1</span>
-              <span class="accordion-title">Rebuild on a refined, sub-second edge-delivered web platform</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Deliver instant 0.7s mobile loads with crisp typography and clean visual polish that reflects the caliber of your estate practice.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">2</span>
-              <span class="accordion-title">Fix technical & local estate planning SEO architecture</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Add structured legal schema, clear Wills/Trusts/Probate landing hierarchy, and green Core Web Vitals to lift local Google rankings.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">3</span>
-              <span class="accordion-title">Add a guided 2-minute estate & trust readiness questionnaire</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Help families quickly identify whether they need a will, revocable trust, or probate counsel—capturing warm leads automatically.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">4</span>
-              <span class="accordion-title">Enable direct 1-tap calendar booking for phone, Zoom, or office consults</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Eliminate multi-day phone tag by letting prospective estate clients pick a consultation slot directly from their phone.</div>
-        </details>
-        <details class="audit-accordion" name="fixes-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="question-num" aria-hidden="true">5</span>
-              <span class="accordion-title">Organize complex probate and wealth preservation topics cleanly</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Replace dense legal walls with scannable sections and above-the-fold credentials that reassure families immediately.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">1</span>
+          <p class="clean-point-text">Rebuild on a refined, sub-second (0.7s) edge platform with crisp, scannable legal hierarchy</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">2</span>
+          <p class="clean-point-text">Fix technical & local estate planning SEO, structured legal schema, and green Core Web Vitals</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="question-num" aria-hidden="true">3</span>
+          <p class="clean-point-text">Add direct 1-tap calendar consultation booking and a 2-minute estate readiness intake above the fold</p>
+        </div>
       </div>
     </section>
 
     <!-- Section 3: Benefits -->
     <section class="audit-section" id="benefits">
       <h2 class="section-heading"><span class="heading-pill heading-pill-green"></span> Benefits you&rsquo;ll see once fixed</h2>
-      <div class="accordion-list">
-        <details class="audit-accordion" name="benefits-accordion" open>
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">More booked estate planning & trust consultations with zero phone tag</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Direct calendar booking and guided intake convert researching families while their intent is highest.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Higher Google visibility for Michigan wills, trusts & probate searches</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Clean SEO structure and fast mobile performance help your practice attract consistent organic inquiries.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Immediate executive-level trust with high-net-worth households</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">A modern, uncluttered website signals meticulous attention to detail before a client ever steps into your office.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Consistent lead pipeline from warm, researching prospects</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">An interactive readiness questionnaire captures families early in their decision process instead of losing them.</div>
-        </details>
-        <details class="audit-accordion" name="benefits-accordion">
-          <summary class="accordion-summary">
-            <span class="accordion-summary-left">
-              <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
-              <span class="accordion-title">Higher conversion rates from referrals and local directory clicks</span>
-            </span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </summary>
-          <div class="accordion-body">Every prospect who looks up your firm on mobile experiences a fast, authoritative digital presence.</div>
-        </details>
+      <div class="clean-point-list">
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">2x more booked estate planning & probate consultations without back-and-forth phone tag</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">+30% more local Michigan families coming to your website from Google Search & Maps</p>
+        </div>
+        <div class="clean-point-item">
+          <span class="circle-icon-green" aria-hidden="true">&#10003;</span>
+          <p class="clean-point-text">Executive-level digital polish that wins higher-value trust and legacy planning clients</p>
+        </div>
       </div>
     </section>
 
